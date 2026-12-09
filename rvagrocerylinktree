@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=https://linktr.ee/rvagrocery">
+  <link rel="canonical" href="https://linktr.ee/rvagrocery">
+  <title>Redirecting to our RVA Grocery Linktree...</title>
+  <script>
+    window.location.replace("https://linktr.ee/rvagrocery");
+  </script>
+</head>
+<body>
+  <p>If you are not redirected automatically, <a href="https://linktr.ee/rvagrocery">click here to view our RVA Grocery Linktree</a>.</p>
+</body>
+</html>
